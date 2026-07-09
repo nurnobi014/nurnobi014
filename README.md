@@ -1,3 +1,12 @@
+<p align="center">
+<a href="https://git.io/typing-svg"><img alt="RIYAN_20250929_175811_👫Vivid Color by Riyan" src="https://github.com/user-attachments/assets/78eeacbc-9b58-45ec-8a8f-a22f373930b3" />
+
+</a>
+</p>
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=NURNOBI+ALVI;MERN+Stack+Web+Developer;Next.js+16;Express.js+5.2.1;React.js+19;React+Router+v7+Expert;Full+Stack+Web+Developer" alt="Typing SVG" /></a>
+</p>
+</P>
 # 💫 About Me:
 ## 👋 About Me<br><br>💻 I'm currently working on Web Development & Social Media<br><br>📱 Social Media Expert (Facebook, Instagram & WhatsApp)<br><br>🤝 I'm looking to collaborate on Web Development & Digital Marketing projects<br><br>🌱 I'm currently learning Java, JavaScript, React, Node.js & Python<br><br>💬 Ask me about Web Development, GitHub & Social Media<br><br>🎯 Goal: To become a Full-Stack Developer<br><br>⚡ Fun fact: I love building websites and growing social media presence.
 
